@@ -23,7 +23,7 @@
 
         <div class="flex items-center gap-2.5">
             <a href="{{ route('login') }}" class="hidden text-sm font-medium text-white/80 transition hover:text-white md:block">Sign in</a>
-            <a href="{{ route('register') }}" class="btn-glow hidden rounded-full px-5 py-2.5 text-sm font-semibold text-white sm:inline-flex">Start investing</a>
+            <a href="{{ route('register') }}" class="btn-glow hidden rounded-full px-5 py-2.5 text-sm font-semibold text-white sm:inline-flex">Sign up</a>
 
             {{-- Hamburger (opens full-screen menu) --}}
             <button data-nav-toggle class="grid h-11 w-11 place-items-center rounded-2xl glass transition active:scale-95 md:hidden" aria-label="Open menu" aria-expanded="false">
@@ -61,7 +61,7 @@
             {{-- footer CTAs --}}
             <div class="grid grid-cols-2 gap-3 px-6 pb-[max(2.5rem,env(safe-area-inset-bottom))]">
                 <a href="{{ route('login') }}" class="rounded-2xl glass py-3.5 text-center text-base font-semibold text-white/90 transition hover:bg-white/10">Sign in</a>
-                <a href="{{ route('register') }}" class="btn-glow rounded-2xl py-3.5 text-center text-base font-bold text-white">Start investing</a>
+                <a href="{{ route('register') }}" class="btn-glow rounded-2xl py-3.5 text-center text-base font-bold text-white">Sign up</a>
             </div>
         </div>
     </div>

@@ -5,7 +5,7 @@
         title='Own <span class="text-gradient">property</span>, earn passive income'
         subtitle="Invest in fractional, tokenized real estate across prime cities — from $50 — and collect rental income paid monthly.">
         <x-slot:actions>
-            <a href="{{ route('register') }}" data-magnetic class="btn-glow rounded-full px-7 py-3.5 text-base font-semibold">Start investing</a>
+            <a href="{{ route('register') }}" data-magnetic class="btn-glow rounded-full px-7 py-3.5 text-base font-semibold">Sign up</a>
             <a href="{{ route('invest') }}" class="rounded-full glass px-7 py-3.5 text-base font-semibold text-white/90 transition hover:bg-white/10">Explore all assets</a>
         </x-slot:actions>
     </x-page-hero>

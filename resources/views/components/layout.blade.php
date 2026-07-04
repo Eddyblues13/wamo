@@ -1,6 +1,6 @@
 @props([
-    'title' => 'Fintriva — Invest in Crypto, Tesla, Stocks & Forex',
-    'description' => 'Fintriva is the modern wealth platform to invest in crypto, Tesla & global stocks, real estate and trade forex — all from one secure, professional dashboard.',
+    'title' => 'Brivex — Invest in Crypto, Tesla, Stocks & Forex',
+    'description' => 'Brivex is the modern wealth platform to invest in crypto, Tesla & global stocks, real estate and trade forex — all from one secure, professional dashboard.',
 ])
 
 <!DOCTYPE html>
@@ -19,11 +19,24 @@
     {{-- Scroll progress bar --}}
     <div id="scroll-progress"></div>
 
-    {{-- Ambient background glows --}}
+    {{-- Living moving background (each layer wrapped so mouse-parallax composes with its CSS drift) --}}
     <div class="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-        <div class="absolute -top-40 -left-40 h-[40rem] w-[40rem] rounded-full bg-brand/25 blur-[120px] animate-pulse-glow" style="animation:aurora 16s ease-in-out infinite"></div>
-        <div class="absolute top-1/3 -right-40 h-[36rem] w-[36rem] rounded-full bg-violet/25 blur-[120px] animate-pulse-glow" style="animation:aurora 20s ease-in-out infinite reverse;animation-delay:1.2s"></div>
-        <div class="absolute bottom-0 left-1/3 h-[32rem] w-[32rem] rounded-full bg-emerald/15 blur-[120px] animate-pulse-glow" style="animation:aurora 24s ease-in-out infinite;animation-delay:2.4s"></div>
+        {{-- swirling gradient mesh --}}
+        <div class="absolute inset-0" data-parallax="18"><div class="bg-mesh opacity-70"></div></div>
+
+        {{-- drifting aurora orbs --}}
+        <div class="absolute inset-0" data-parallax="34"><div class="bg-orb -top-40 -left-40 h-[40rem] w-[40rem] bg-brand/25" style="animation:drift-a 26s ease-in-out infinite"></div></div>
+        <div class="absolute inset-0" data-parallax="46"><div class="bg-orb top-1/3 -right-40 h-[36rem] w-[36rem] bg-violet/25" style="animation:drift-b 32s ease-in-out infinite;animation-delay:1.2s"></div></div>
+        <div class="absolute inset-0" data-parallax="26"><div class="bg-orb bottom-0 left-1/3 h-[32rem] w-[32rem] bg-emerald/15" style="animation:drift-a 38s ease-in-out infinite reverse;animation-delay:2.4s"></div></div>
+
+        {{-- floating wireframe shapes --}}
+        <div class="absolute inset-0" data-parallax="60"><div class="bg-shape bg-shape--squircle left-[8%] top-[18%] h-24 w-24" style="--r:-8deg;animation-delay:.4s"></div></div>
+        <div class="absolute inset-0" data-parallax="72"><div class="bg-shape bg-shape--ring right-[12%] top-[26%] h-16 w-16" style="--r:12deg;animation-duration:18s"></div></div>
+        <div class="absolute inset-0" data-parallax="90"><div class="bg-shape bg-shape--squircle left-[20%] bottom-[16%] h-14 w-14" style="--r:20deg;animation-duration:12s;animation-delay:1.1s"></div></div>
+        <div class="absolute inset-0" data-parallax="54"><div class="bg-shape bg-shape--ring right-[24%] bottom-[22%] h-20 w-20" style="--r:-14deg;animation-duration:16s;animation-delay:.7s"></div></div>
+
+        {{-- sweeping light beam --}}
+        <div class="bg-beam"></div>
     </div>
 
     @include('partials.navbar')

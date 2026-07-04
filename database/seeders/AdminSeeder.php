@@ -9,13 +9,13 @@ class AdminSeeder extends Seeder
 {
     public function run(): void
     {
-        $email = 'admin@fintriva.com';
+        $email = 'admin@brivex.com';
         $password = 'password';
 
         Admin::updateOrCreate(
             ['email' => $email],
             [
-                'name' => 'Fintriva Admin',
+                'name' => 'Brivex Admin',
                 'password' => $password,
                 'role' => 'super',
             ],

@@ -1,4 +1,4 @@
-<x-app-layout title="Dashboard — Fintriva">
+<x-app-layout title="Dashboard — Brivex">
 
     {{-- Live ticker tape --}}
     <div class="reveal mb-8 overflow-hidden rounded-2xl glass">

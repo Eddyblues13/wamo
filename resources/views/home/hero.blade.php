@@ -44,7 +44,21 @@
 
         {{-- 3D visual: floating dashboard + coins --}}
         <div class="reveal mt-6 lg:mt-0" data-delay="150">
-            <div class="relative mx-auto w-full max-w-sm lg:max-w-none" style="perspective:1400px">
+            <div class="relative mx-auto w-full max-w-sm lg:max-w-none" style="perspective:1400px" data-parallax="20">
+                {{-- floating 3D wireframe cube --}}
+                <div class="scene-3d pointer-events-none absolute -right-4 -top-10 z-10 hidden h-20 w-20 sm:block" data-parallax="40">
+                    <div class="cube-float h-full w-full" style="--s:40px">
+                        <div class="cube-3d">
+                            <div class="cube__face cf-front"></div>
+                            <div class="cube__face cf-back"></div>
+                            <div class="cube__face cf-right"></div>
+                            <div class="cube__face cf-left"></div>
+                            <div class="cube__face cf-top"></div>
+                            <div class="cube__face cf-bottom"></div>
+                        </div>
+                    </div>
+                </div>
+
                 {{-- floating + spinning 3D coins --}}
                 <div class="scene-3d absolute -left-3 top-4 z-20 h-16 w-16 animate-float sm:-left-6 sm:top-8 sm:h-24 sm:w-24" style="animation-delay:.3s">
                     <div class="coin coin-spin h-full w-full" style="--coin-a:#f9d65c;--coin-b:#c08a16">

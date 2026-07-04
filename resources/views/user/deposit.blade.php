@@ -1,4 +1,4 @@
-<x-app-layout title="Deposit — Fintriva">
+<x-app-layout title="Deposit — Brivex">
 
     @php
         $typeMeta = [

@@ -1,5 +1,5 @@
 @props([
-    'title' => 'Admin — Fintriva',
+    'title' => 'Admin — Brivex',
 ])
 
 @php

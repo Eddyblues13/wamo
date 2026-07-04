@@ -1,4 +1,4 @@
-<x-app-layout :title="$config['title'].' — Fintriva'">
+<x-app-layout :title="$config['title'].' — Brivex'">
 
     @php $isCrypto = $market === 'crypto'; @endphp
 

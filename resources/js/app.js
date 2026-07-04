@@ -1,4 +1,4 @@
-// Fintriva homepage interactions: scroll reveal, 3D tilt, animated counters, mobile nav.
+// Brivex homepage interactions: scroll reveal, 3D tilt, animated counters, mobile nav.
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -14,6 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initConstellation();
     initRotatingWord();
     initMagnetic();
+    initParallax();
     initLivePrices();
     initFaq();
 });
@@ -249,6 +250,8 @@ function initConstellation() {
     const ctx = canvas.getContext('2d');
     const host = canvas.parentElement;
     let w, h, points, raf;
+    const mouse = { x: -9999, y: -9999 };
+    const MOUSE_RADIUS = 170;
 
     const COUNT = () => Math.min(70, Math.floor(window.innerWidth / 22));
 
@@ -263,12 +266,28 @@ function initConstellation() {
         }));
     }
 
+    host.addEventListener('mousemove', (e) => {
+        const r = host.getBoundingClientRect();
+        mouse.x = e.clientX - r.left;
+        mouse.y = e.clientY - r.top;
+    });
+    host.addEventListener('mouseleave', () => { mouse.x = mouse.y = -9999; });
+
     function draw() {
         ctx.clearRect(0, 0, w, h);
         for (const p of points) {
             p.x += p.vx; p.y += p.vy;
             if (p.x < 0 || p.x > w) p.vx *= -1;
             if (p.y < 0 || p.y > h) p.vy *= -1;
+
+            // Gentle pull toward the cursor for a lively, magnetic field.
+            const mdx = mouse.x - p.x, mdy = mouse.y - p.y;
+            const md = Math.hypot(mdx, mdy);
+            if (md < MOUSE_RADIUS && md > 0.5) {
+                const pull = (1 - md / MOUSE_RADIUS) * 0.35;
+                p.x += (mdx / md) * pull;
+                p.y += (mdy / md) * pull;
+            }
         }
         for (let i = 0; i < points.length; i++) {
             const a = points[i];
@@ -276,6 +295,18 @@ function initConstellation() {
             ctx.beginPath();
             ctx.arc(a.x, a.y, 1.4, 0, Math.PI * 2);
             ctx.fill();
+
+            // Glowing link from each nearby node to the cursor.
+            const dm = Math.hypot(a.x - mouse.x, a.y - mouse.y);
+            if (dm < MOUSE_RADIUS) {
+                ctx.strokeStyle = `rgba(120,200,255,${0.32 * (1 - dm / MOUSE_RADIUS)})`;
+                ctx.lineWidth = 1;
+                ctx.beginPath();
+                ctx.moveTo(a.x, a.y);
+                ctx.lineTo(mouse.x, mouse.y);
+                ctx.stroke();
+            }
+
             for (let j = i + 1; j < points.length; j++) {
                 const b = points[j];
                 const d = Math.hypot(a.x - b.x, a.y - b.y);
@@ -335,6 +366,36 @@ function initMagnetic() {
         });
         el.addEventListener('mouseleave', () => { el.style.transform = ''; });
     });
+}
+
+/* Depth-based mouse parallax on [data-parallax] layers.
+   The number is the pixel travel at the screen edge — bigger = closer/faster. */
+function initParallax() {
+    if (reduceMotion) return;
+    const layers = [...document.querySelectorAll('[data-parallax]')];
+    if (!layers.length || !window.matchMedia('(pointer: fine)').matches) return;
+
+    let tx = 0, ty = 0, cx = 0, cy = 0, raf = null;
+
+    const loop = () => {
+        cx += (tx - cx) * 0.08;
+        cy += (ty - cy) * 0.08;
+        layers.forEach((el) => {
+            const depth = parseFloat(el.dataset.parallax) || 12;
+            el.style.transform = `translate3d(${(-cx * depth).toFixed(2)}px, ${(-cy * depth).toFixed(2)}px, 0)`;
+        });
+        if (Math.abs(tx - cx) > 0.0005 || Math.abs(ty - cy) > 0.0005) {
+            raf = requestAnimationFrame(loop);
+        } else {
+            raf = null;
+        }
+    };
+
+    window.addEventListener('mousemove', (e) => {
+        tx = (e.clientX / window.innerWidth - 0.5) * 2;
+        ty = (e.clientY / window.innerHeight - 0.5) * 2;
+        if (!raf) raf = requestAnimationFrame(loop);
+    }, { passive: true });
 }
 
 /* Real live crypto prices from Binance's public API (free, no key, accurate).

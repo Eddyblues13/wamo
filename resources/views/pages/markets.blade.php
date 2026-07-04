@@ -1,4 +1,4 @@
-<x-layout title="Markets — Fintriva" description="Track live prices across crypto, stocks, forex and commodities on Fintriva.">
+<x-layout title="Markets — Brivex" description="Track live prices across crypto, stocks, forex and commodities on Brivex.">
 
     <x-page-hero
         eyebrow="Markets"

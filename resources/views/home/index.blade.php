@@ -1,6 +1,6 @@
 <x-layout
-    title="Fintriva — Invest in Crypto, Tesla, Stocks & Forex"
-    description="Fintriva is the modern wealth platform to invest in crypto, Tesla & global stocks, real estate and trade forex — all from one secure, professional dashboard.">
+    title="Brivex — Invest in Crypto, Tesla, Stocks & Forex"
+    description="Brivex is the modern wealth platform to invest in crypto, Tesla & global stocks, real estate and trade forex — all from one secure, professional dashboard.">
 
     @include('home.hero')
     @include('home.ticker')

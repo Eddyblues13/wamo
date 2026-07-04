@@ -1,7 +1,7 @@
 {{-- ============ WHY BRIVEX (bento) ============ --}}
 <section class="py-24">
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <x-section-heading eyebrow="Built for serious investors" title="Why investors choose Brivex" />
+        <x-section-heading eyebrow="Built for serious investors" title="Why thousands choose Brivex" />
 
         <div class="mt-14 grid auto-rows-[180px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {{-- Feature hero cell --}}
@@ -21,7 +21,7 @@
                     ['⚡', 'Rapid withdrawals', 'Settle funds to your bank in seconds, any day of the week.'],
                     ['💸', 'Transparent pricing', 'A flat 0.1% fee with no hidden spreads or surprise charges.'],
                     ['🔒', 'Insured to $250k', 'Eligible balances are protected by custodial insurance.'],
-                    ['🌍', '180+ countries', 'Invest globally across 30+ currencies from one account.'],
+                    ['🌍', '180+ countries', 'Go global across 30+ currencies from one account.'],
                 ];
             @endphp
             @foreach ($bento as [$icon, $title, $desc])

@@ -3,7 +3,7 @@
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
         <x-section-heading
             eyebrow="A complete asset suite"
-            title="Invest across every major market"
+            title="Access every major market"
             subtitle="Build a diversified portfolio from a single account — spanning digital assets, listed equities, real estate and currency markets." />
 
         <div class="mt-16 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">

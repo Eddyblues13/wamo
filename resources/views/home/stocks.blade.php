@@ -4,7 +4,7 @@
         <div class="reveal flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-end">
             <div class="max-w-2xl">
                 <p class="text-sm font-semibold uppercase tracking-widest text-brand-bright">Equities</p>
-                <h2 class="mt-3 text-4xl font-black tracking-tight sm:text-5xl">Invest in the world's leading companies</h2>
+                <h2 class="mt-3 text-4xl font-black tracking-tight sm:text-5xl">Own the world's leading companies</h2>
                 <p class="mt-4 text-lg text-white/60">Acquire fractional shares of the largest publicly listed companies from as little as $1 — commission-free, settled in real time.</p>
             </div>
             <a href="{{ route('stocks') }}" class="inline-flex shrink-0 items-center gap-2 rounded-full glass px-6 py-3 text-sm font-semibold text-white/90 transition hover:bg-white/10">

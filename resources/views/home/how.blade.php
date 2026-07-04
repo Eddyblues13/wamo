@@ -1,7 +1,7 @@
 {{-- ============ HOW IT WORKS ============ --}}
 <section id="how" class="py-24">
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <x-section-heading eyebrow="Getting started" title="Begin investing in three steps" />
+        <x-section-heading eyebrow="Getting started" title="Get started in three steps" />
 
         <div class="mt-16 grid gap-8 md:grid-cols-3">
             @php

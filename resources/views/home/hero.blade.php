@@ -21,7 +21,7 @@
             </h1>
 
             <p class="mt-6 max-w-xl text-lg text-white/70">
-                A single, secure platform to invest in cryptocurrencies, global equities, real estate and
+                A single, secure platform for cryptocurrencies, global equities, real estate and
                 currency markets — engineered with institutional-grade security and real-time market intelligence.
             </p>
 

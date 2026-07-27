@@ -17,6 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
     initParallax();
     initLivePrices();
     initFaq();
+    initPasswordToggle();
 });
 
 /* Reveal elements as they scroll into view */
@@ -464,6 +465,32 @@ function initFaq() {
             const isOpen = item.classList.contains('open');
             document.querySelectorAll('[data-faq].open').forEach((o) => o.classList.remove('open'));
             if (!isOpen) item.classList.add('open');
+        });
+    });
+}
+
+/* Eye button that reveals/hides the value of a password field */
+function initPasswordToggle() {
+    document.querySelectorAll('[data-password-field]').forEach((field) => {
+        const input = field.querySelector('input');
+        const toggle = field.querySelector('[data-password-toggle]');
+        if (!input || !toggle) return;
+
+        const showIcon = toggle.querySelector('[data-password-icon="show"]');
+        const hideIcon = toggle.querySelector('[data-password-icon="hide"]');
+
+        toggle.addEventListener('click', () => {
+            const revealing = input.type === 'password';
+            input.type = revealing ? 'text' : 'password';
+            showIcon.classList.toggle('hidden', revealing);
+            hideIcon.classList.toggle('hidden', !revealing);
+            toggle.setAttribute('aria-pressed', revealing ? 'true' : 'false');
+            toggle.setAttribute('aria-label', revealing ? 'Hide password' : 'Show password');
+
+            // Keep the caret where the user left it.
+            const end = input.value.length;
+            input.focus();
+            input.setSelectionRange(end, end);
         });
     });
 }

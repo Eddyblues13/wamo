@@ -34,10 +34,5 @@ class RegisteredUserController extends Controller
         $code = $user->issueVerificationCode();
 
         Mail::to($user->email)->send(new VerificationCodeMail($code, $user->name));
-
-        // In local development there is no real mailbox, so surface the code once.
-        if (app()->environment('local')) {
-            session()->flash('dev_code', $code);
-        }
     }
 }

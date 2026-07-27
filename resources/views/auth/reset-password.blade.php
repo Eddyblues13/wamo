@@ -20,12 +20,12 @@
                     </div>
                     <div>
                         <label for="password" class="mb-1.5 block text-xs font-medium text-white/50">New password</label>
-                        <input id="password" name="password" type="password" required placeholder="At least 8 characters" class="w-full rounded-2xl bg-white/5 px-4 py-3 text-sm text-white outline-none ring-1 ring-white/10 transition focus:ring-brand-bright">
+                        <x-password-input placeholder="At least 8 characters" autocomplete="new-password" />
                         @error('password')<p class="mt-1.5 text-xs text-rose-400">{{ $message }}</p>@enderror
                     </div>
                     <div>
                         <label for="password_confirmation" class="mb-1.5 block text-xs font-medium text-white/50">Confirm password</label>
-                        <input id="password_confirmation" name="password_confirmation" type="password" required placeholder="Re-enter your password" class="w-full rounded-2xl bg-white/5 px-4 py-3 text-sm text-white outline-none ring-1 ring-white/10 transition focus:ring-brand-bright">
+                        <x-password-input name="password_confirmation" placeholder="Re-enter your password" autocomplete="new-password" />
                     </div>
                     <button type="submit" class="btn-glow w-full rounded-2xl py-3.5 text-base font-bold text-white">Reset password</button>
                 </form>

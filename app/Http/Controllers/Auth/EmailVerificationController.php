@@ -99,10 +99,6 @@ class EmailVerificationController extends Controller
 
         Mail::to($user->email)->send(new VerificationCodeMail($code, $user->name));
 
-        if (app()->environment('local')) {
-            session()->flash('dev_code', $code);
-        }
-
         return back()->with('status', 'A new verification code has been sent.');
     }
 }

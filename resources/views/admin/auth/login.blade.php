@@ -60,10 +60,7 @@
                     </div>
                     <div>
                         <label for="password" class="mb-1.5 block text-xs font-medium text-white/50">Password</label>
-                        <div class="flex items-center rounded-2xl bg-white/5 px-4 ring-1 ring-white/10 focus-within:ring-brand-bright">
-                            <svg class="h-4 w-4 text-white/30" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><rect x="5" y="11" width="14" height="9" rx="2"/><path stroke-linecap="round" d="M8 11V8a4 4 0 018 0v3"/></svg>
-                            <input id="password" name="password" type="password" required placeholder="••••••••" class="w-full bg-transparent py-3 pl-2 text-sm text-white outline-none">
-                        </div>
+                        <x-password-input :icon="true" />
                         @error('password')<p class="mt-1.5 text-xs text-rose-400">{{ $message }}</p>@enderror
                     </div>
                     <label class="flex items-center gap-2 text-sm text-white/60">

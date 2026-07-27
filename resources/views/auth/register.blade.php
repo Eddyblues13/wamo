@@ -24,12 +24,12 @@
                     </div>
                     <div>
                         <label for="password" class="mb-1.5 block text-xs font-medium text-white/50">Password</label>
-                        <input id="password" name="password" type="password" required placeholder="At least 8 characters" class="w-full rounded-2xl bg-white/5 px-4 py-3 text-sm text-white outline-none ring-1 ring-white/10 transition focus:ring-brand-bright">
+                        <x-password-input placeholder="At least 8 characters" autocomplete="new-password" />
                         @error('password')<p class="mt-1.5 text-xs text-rose-400">{{ $message }}</p>@enderror
                     </div>
                     <div>
                         <label for="password_confirmation" class="mb-1.5 block text-xs font-medium text-white/50">Confirm password</label>
-                        <input id="password_confirmation" name="password_confirmation" type="password" required placeholder="Re-enter your password" class="w-full rounded-2xl bg-white/5 px-4 py-3 text-sm text-white outline-none ring-1 ring-white/10 transition focus:ring-brand-bright">
+                        <x-password-input name="password_confirmation" placeholder="Re-enter your password" autocomplete="new-password" />
                     </div>
                     <label class="flex items-start gap-2 text-sm text-white/60">
                         <input type="checkbox" name="terms" value="1" required class="mt-0.5 h-4 w-4 rounded border-white/20 bg-white/5 accent-brand">

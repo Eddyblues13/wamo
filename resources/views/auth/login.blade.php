@@ -22,7 +22,7 @@
                             <label for="password" class="block text-xs font-medium text-white/50">Password</label>
                             <a href="{{ route('password.request') }}" class="text-xs text-brand-bright hover:underline">Forgot?</a>
                         </div>
-                        <input id="password" name="password" type="password" required placeholder="••••••••" class="w-full rounded-2xl bg-white/5 px-4 py-3 text-sm text-white outline-none ring-1 ring-white/10 transition focus:ring-brand-bright">
+                        <x-password-input />
                         @error('password')<p class="mt-1.5 text-xs text-rose-400">{{ $message }}</p>@enderror
                     </div>
                     <label class="flex items-center gap-2 text-sm text-white/60">

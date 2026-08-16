@@ -1,7 +1,7 @@
 {{-- Smartsupp Live Chat script --}}
 <script type="text/javascript">
     var _smartsupp = _smartsupp || {};
-    _smartsupp.key = '88d24021d98b361c05fdd41b888e24e702389bed';
+    _smartsupp.key = '4c1c9bb4cce8b75403456c71f947afe28d740a24';
     window.smartsupp || (function (d) {
         var s, c, o = smartsupp = function () { o._.push(arguments); }; o._ = [];
         s = d.getElementsByTagName('script')[0]; c = d.createElement('script');

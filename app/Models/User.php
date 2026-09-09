@@ -2,6 +2,7 @@
 
 namespace App\Models;
 
+use App\Mail\NotificationMail;
 use Database\Factories\UserFactory;
 use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
@@ -13,6 +14,7 @@ use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Carbon;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
+use Illuminate\Support\Facades\Mail;
 
 #[Fillable(['name', 'email', 'password'])]
 #[Hidden(['password', 'remember_token', 'verification_code'])]
@@ -175,5 +177,27 @@ class User extends Authenticatable implements MustVerifyEmail
             'verification_code_expires_at' => null,
             'verification_attempts' => 0,
         ])->save();
+    }
+
+    /**
+     * Email a branded password reset link instead of Laravel's default notification.
+     */
+    public function sendPasswordResetNotification($token): void
+    {
+        $url = route('password.reset', ['token' => $token, 'email' => $this->email]);
+
+        Mail::to($this->email)->send(new NotificationMail(
+            'Reset your Brivex password',
+            'Password reset requested',
+            $this->name,
+            [
+                'We received a request to reset the password for your Brivex Equilty account.',
+                'Click the button below to choose a new password. This link expires in 60 minutes.',
+            ],
+            [],
+            'If you did not request a password reset, you can safely ignore this email — your password will stay the same.',
+            'Reset my password',
+            $url,
+        ));
     }
 }

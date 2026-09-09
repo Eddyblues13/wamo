@@ -29,6 +29,10 @@
                     </div>
                     <button type="submit" class="btn-glow w-full rounded-2xl py-3.5 text-base font-bold text-white">Reset password</button>
                 </form>
+
+                <p class="mt-6 text-center text-sm text-white/55">
+                    <a href="{{ route('login') }}" class="font-semibold text-brand-bright hover:underline">Back to sign in</a>
+                </p>
             </div>
         </div>
     </section>

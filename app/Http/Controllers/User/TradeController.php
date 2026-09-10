@@ -28,6 +28,9 @@ class TradeController extends Controller
                 'tvSymbols' => [
                     ['NASDAQ:TSLA', 'Tesla'], ['NASDAQ:AMZN', 'Amazon'], ['NASDAQ:AAPL', 'Apple'],
                     ['NASDAQ:NVDA', 'Nvidia'], ['NASDAQ:MSFT', 'Microsoft'], ['NASDAQ:META', 'Meta'],
+                    ['NASDAQ:GOOGL', 'Alphabet'], ['NASDAQ:ASML', 'ASML'], ['NYSE:SAP', 'SAP'],
+                    ['NYSE:KO', 'Coca-Cola'], ['EURONEXT:AIR', 'Airbus'], ['NYSE:CVX', 'Chevron'],
+                    ['NASDAQ:PEP', 'PepsiCo'], ['NASDAQ:PSNY', 'Polestar'],
                 ],
                 'assets' => [
                     ['TSLA', 'Tesla, Inc.', '248.50', '+1.9%', true, 'from-red-500 to-rose-600'],
@@ -36,6 +39,14 @@ class TradeController extends Controller
                     ['NVDA', 'NVIDIA Corp.', '124.80', '+3.2%', true, 'from-green-500 to-emerald-600'],
                     ['MSFT', 'Microsoft', '441.20', '+1.1%', true, 'from-sky-500 to-blue-600'],
                     ['META', 'Meta Platforms', '512.30', '+2.0%', true, 'from-blue-500 to-sky-500'],
+                    ['GOOGL', 'Alphabet (Google)', '178.90', '+1.5%', true, 'from-amber-400 to-blue-500'],
+                    ['ASML', 'ASML Holding', '905.40', '+1.4%', true, 'from-cyan-400 to-sky-600'],
+                    ['SAP', 'SAP SE', '218.60', '+0.9%', true, 'from-blue-400 to-indigo-600'],
+                    ['KO', 'Coca-Cola Co.', '71.25', '+0.4%', true, 'from-red-500 to-red-700'],
+                    ['AIR', 'Airbus SE', '163.80', '+1.2%', true, 'from-sky-400 to-slate-600'],
+                    ['CVX', 'Chevron Corp.', '158.90', '+0.6%', true, 'from-indigo-500 to-blue-700'],
+                    ['PEP', 'PepsiCo, Inc.', '172.40', '-0.3%', false, 'from-blue-500 to-rose-500'],
+                    ['PSNY', 'Polestar Automotive', '1.24', '+5.2%', true, 'from-zinc-500 to-slate-700'],
                 ],
             ],
             'forex' => [

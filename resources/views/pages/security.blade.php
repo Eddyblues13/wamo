@@ -1,4 +1,4 @@
-<x-layout title="Security — Brivex" description="How Brivex protects your money and data: insured custody, encryption and 24/7 monitoring.">
+<x-layout title="Security — Unique Equity Markets" description="How Unique Equity Markets protects your money and data: insured custody, encryption and 24/7 monitoring.">
 
     <x-page-hero
         eyebrow="Security"
@@ -23,8 +23,8 @@
         <div class="mx-auto max-w-3xl px-6 text-center lg:px-8">
             <div class="reveal rounded-3xl glass p-10">
                 <h2 class="text-2xl font-bold">Found a vulnerability?</h2>
-                <p class="mt-3 text-white/60">We run a responsible disclosure program and reward researchers who help keep Brivex safe.</p>
-                <a href="mailto:security@brivex.com" class="btn-glow mt-6 inline-flex rounded-full px-7 py-3 text-sm font-semibold">Report to security@brivex.com</a>
+                <p class="mt-3 text-white/60">We run a responsible disclosure program and reward researchers who help keep Unique Equity Markets safe.</p>
+                <a href="mailto:security@uniqueequitymarkets.com" class="btn-glow mt-6 inline-flex rounded-full px-7 py-3 text-sm font-semibold">Report to security@uniqueequitymarkets.com</a>
             </div>
         </div>
     </section>

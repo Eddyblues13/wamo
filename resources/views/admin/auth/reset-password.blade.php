@@ -1,5 +1,5 @@
 <x-admin-auth-layout
-    title="Set a new admin password — Brivex"
+    title="Set a new admin password — Unique Equity Markets"
     badge="PASSWORD RECOVERY"
     heading="Set a new password"
     subheading="Choose a strong password to secure the console."

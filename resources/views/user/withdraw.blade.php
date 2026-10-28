@@ -1,4 +1,4 @@
-<x-app-layout title="Withdraw — Brivex">
+<x-app-layout title="Withdraw — Unique Equity Markets">
 
     <div class="reveal">
         <h1 class="text-2xl font-black tracking-tight sm:text-3xl">Withdraw funds</h1>

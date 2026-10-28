@@ -1,4 +1,4 @@
-<x-layout title="Create account — Brivex" description="Open a free Brivex account and start investing in minutes.">
+<x-layout title="Create account — Unique Equity Markets" description="Open a free Unique Equity Markets account and start investing in minutes.">
 
     <section class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 py-32">
         <div class="absolute inset-0 -z-10 bg-grid"></div>

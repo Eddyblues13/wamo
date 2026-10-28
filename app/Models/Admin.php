@@ -33,11 +33,11 @@ class Admin extends Authenticatable
         $url = route('admin.password.reset', ['token' => $token, 'email' => $this->email]);
 
         Mail::to($this->email)->send(new NotificationMail(
-            'Reset your Brivex admin password',
+            'Reset your Unique Equity Markets admin password',
             'Admin password reset requested',
             $this->name,
             [
-                'We received a request to reset the password for your Brivex Equilty administrator account.',
+                'We received a request to reset the password for your Unique Equity Markets administrator account.',
                 'Click the button below to choose a new password. This link expires in 60 minutes.',
             ],
             [],

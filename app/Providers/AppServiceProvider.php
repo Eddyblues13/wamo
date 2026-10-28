@@ -20,7 +20,7 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        Paginator::defaultView('vendor.pagination.brivex');
-        Paginator::defaultSimpleView('vendor.pagination.brivex');
+        Paginator::defaultView('vendor.pagination.uniqueequitymarkets');
+        Paginator::defaultSimpleView('vendor.pagination.uniqueequitymarkets');
     }
 }

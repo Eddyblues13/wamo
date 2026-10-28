@@ -1,4 +1,4 @@
-<x-layout title="Forex — Brivex" description="Trade 60+ currency pairs 24/5 with tight spreads, leverage and pro-grade charting.">
+<x-layout title="Forex — Unique Equity Markets" description="Trade 60+ currency pairs 24/5 with tight spreads, leverage and pro-grade charting.">
 
     <x-page-hero
         eyebrow="Forex"

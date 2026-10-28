@@ -1,4 +1,4 @@
-<x-layout title="Markets — Brivex" description="Track live prices across crypto, stocks, forex and commodities on Brivex.">
+<x-layout title="Markets — Unique Equity Markets" description="Track live prices across crypto, stocks, forex and commodities on Unique Equity Markets.">
 
     <x-page-hero
         eyebrow="Markets"

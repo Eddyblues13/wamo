@@ -1,7 +1,7 @@
-{{-- ============ WHY BRIVEX (bento) ============ --}}
+{{-- ============ WHY UNIQUE EQUITY MARKETS (bento) ============ --}}
 <section class="py-24">
     <div class="mx-auto max-w-7xl px-6 lg:px-8">
-        <x-section-heading eyebrow="Built for serious investors" title="Why thousands choose Brivex" />
+        <x-section-heading eyebrow="Built for serious investors" title="Why thousands choose Unique Equity Markets" />
 
         <div class="mt-14 grid auto-rows-[180px] grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {{-- Feature hero cell --}}

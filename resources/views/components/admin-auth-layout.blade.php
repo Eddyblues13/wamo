@@ -1,5 +1,5 @@
 @props([
-    'title' => 'Admin Console — Brivex',
+    'title' => 'Admin Console — Unique Equity Markets',
     'badge' => 'ADMIN CONSOLE',
     'heading' => 'Sign in',
     'subheading' => null,
@@ -30,7 +30,7 @@
                     <svg class="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4z"/></svg>
                     Secured administration
                 </span>
-                <h1 class="mt-5 max-w-md text-4xl font-black leading-tight tracking-tight">The Brivex control center</h1>
+                <h1 class="mt-5 max-w-md text-4xl font-black leading-tight tracking-tight">The Unique Equity Markets control center</h1>
                 <p class="mt-4 max-w-sm text-white/55">Manage users, investments, deposits and platform operations from one secure console.</p>
 
                 <div class="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/60">
@@ -40,7 +40,7 @@
                 </div>
             </div>
 
-            <p class="text-xs text-white/30">© {{ date('Y') }} Brivex Equilty · Authorized personnel only</p>
+            <p class="text-xs text-white/30">© {{ date('Y') }} Unique Equity Markets · Authorized personnel only</p>
         </div>
 
         {{-- Form panel --}}

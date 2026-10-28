@@ -187,11 +187,11 @@ class User extends Authenticatable implements MustVerifyEmail
         $url = route('password.reset', ['token' => $token, 'email' => $this->email]);
 
         Mail::to($this->email)->send(new NotificationMail(
-            'Reset your Brivex password',
+            'Reset your Unique Equity Markets password',
             'Password reset requested',
             $this->name,
             [
-                'We received a request to reset the password for your Brivex Equilty account.',
+                'We received a request to reset the password for your Unique Equity Markets account.',
                 'Click the button below to choose a new password. This link expires in 60 minutes.',
             ],
             [],

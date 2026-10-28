@@ -20,7 +20,7 @@ class VerificationCodeMail extends Mailable
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Your Brivex verification code',
+            subject: 'Your Unique Equity Markets verification code',
         );
     }
 

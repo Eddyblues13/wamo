@@ -10,7 +10,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ $code ? $code.' — ' : '' }}Brivex</title>
+    <title>{{ $code ? $code.' — ' : '' }}Unique Equity Markets</title>
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
@@ -46,7 +46,7 @@
             </div>
         </div>
 
-        <p class="mt-10 text-xs text-white/30">Need help? Contact <a href="mailto:support@brivexequilty.com" class="text-white/50 hover:text-white">support@brivexequilty.com</a></p>
+        <p class="mt-10 text-xs text-white/30">Need help? Contact <a href="mailto:support@uniqueequitymarkets.com" class="text-white/50 hover:text-white">support@uniqueequitymarkets.com</a></p>
     </main>
 
 </body>

@@ -1,4 +1,4 @@
-<x-layout title="Careers — Brivex" description="Join Brivex and help build the future of investing. Remote-first, mission-driven.">
+<x-layout title="Careers — Unique Equity Markets" description="Join Unique Equity Markets and help build the future of investing. Remote-first, mission-driven.">
 
     <x-page-hero
         eyebrow="Careers"

@@ -115,10 +115,10 @@ it('lets a user sign in with the new password after resetting', function () {
 |--------------------------------------------------------------------------
 */
 
-function makeAdmin(string $email = 'admin@brivex.com', string $password = 'password'): Admin
+function makeAdmin(string $email = 'admin@uniqueequitymarkets.com', string $password = 'password'): Admin
 {
     return Admin::create([
-        'name' => 'Brivex Admin',
+        'name' => 'Unique Equity Markets Admin',
         'email' => $email,
         'password' => $password,
         'role' => 'super',
@@ -220,7 +220,7 @@ it('keeps the user and admin brokers isolated', function () {
 it('does not email a reset link for an unknown admin', function () {
     Mail::fake();
 
-    $this->post(route('admin.password.email'), ['email' => 'ghost@brivex.com'])
+    $this->post(route('admin.password.email'), ['email' => 'ghost@uniqueequitymarkets.com'])
         ->assertSessionHasErrors('email');
 
     Mail::assertNothingSent();

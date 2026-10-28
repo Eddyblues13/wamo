@@ -46,8 +46,8 @@ class DepositMethodSeeder extends Seeder
             ['type' => 'bank', 'name' => 'Bank Transfer'],
             [
                 'icon' => '🏦',
-                'bank_name' => 'Brivex Financial (Demo Bank)',
-                'account_name' => 'Brivex Holdings Ltd',
+                'bank_name' => 'Unique Equity Financial (Demo Bank)',
+                'account_name' => 'Unique Equity Markets Ltd',
                 'account_number' => '0123456789',
                 'instructions' => 'Transfer to the account above and enter your transfer reference. Funds credited after confirmation.',
                 'min_amount' => 50,

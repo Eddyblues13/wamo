@@ -1,4 +1,4 @@
-<x-app-layout title="Dashboard — Brivex">
+<x-app-layout title="Dashboard — Unique Equity Markets">
 
     {{-- Live ticker tape --}}
     <div class="reveal mb-8 overflow-hidden rounded-2xl glass">

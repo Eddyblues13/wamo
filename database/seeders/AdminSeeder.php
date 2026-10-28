@@ -9,13 +9,13 @@ class AdminSeeder extends Seeder
 {
     public function run(): void
     {
-        $email = 'admin@brivex.com';
+        $email = 'admin@uniqueequitymarkets.com';
         $password = 'password';
 
         Admin::updateOrCreate(
             ['email' => $email],
             [
-                'name' => 'Brivex Admin',
+                'name' => 'Unique Equity Markets Admin',
                 'password' => $password,
                 'role' => 'super',
             ],

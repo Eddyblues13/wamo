@@ -92,15 +92,15 @@
             paintLabel(name);
             if (code === 'en') {
                 setCookie('/en/en');
-                localStorage.removeItem('brivex_lang');
-                localStorage.removeItem('brivex_lang_name');
+                localStorage.removeItem('uniqueequitymarkets_lang');
+                localStorage.removeItem('uniqueequitymarkets_lang_name');
                 location.reload();
                 return;
             }
             setCookie('/en/' + code);
             translateTo(code);
-            localStorage.setItem('brivex_lang', code);
-            localStorage.setItem('brivex_lang_name', name);
+            localStorage.setItem('uniqueequitymarkets_lang', code);
+            localStorage.setItem('uniqueequitymarkets_lang_name', name);
         }
 
         function makeButton(code, native) {
@@ -172,8 +172,8 @@
             menu.addEventListener('click', (e) => e.stopPropagation());
             document.addEventListener('click', () => menu.classList.add('hidden'));
 
-            const saved = localStorage.getItem('brivex_lang');
-            const savedName = localStorage.getItem('brivex_lang_name');
+            const saved = localStorage.getItem('uniqueequitymarkets_lang');
+            const savedName = localStorage.getItem('uniqueequitymarkets_lang_name');
             if (saved && saved !== 'en') {
                 if (savedName) paintLabel(savedName);
                 translateTo(saved);

@@ -1,4 +1,4 @@
-// Brivex homepage interactions: scroll reveal, 3D tilt, animated counters, mobile nav.
+// Unique Equity Markets homepage interactions: scroll reveal, 3D tilt, animated counters, mobile nav.
 
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

@@ -1,4 +1,4 @@
-<x-layout title="Set a new password — Brivex" description="Choose a new password for your Brivex account.">
+<x-layout title="Set a new password — Unique Equity Markets" description="Choose a new password for your Unique Equity Markets account.">
 
     <section class="relative flex min-h-screen items-center justify-center overflow-hidden px-6 py-32">
         <div class="absolute inset-0 -z-10 bg-grid"></div>

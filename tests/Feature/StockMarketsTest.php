@@ -21,7 +21,7 @@ function tradingUser(float $balance = 10000): User
 it('lists every stock on the stocks desk', function () {
     $response = $this->actingAs(tradingUser())->get(route('user.stocks'))->assertOk();
 
-    foreach (['TSLA', 'AMZN', 'AAPL', 'NVDA', 'MSFT', 'META', 'GOOGL', 'ASML', 'SAP', 'KO', 'AIR', 'CVX', 'PEP', 'PSNY'] as $symbol) {
+    foreach (['TSLA', 'AMZN', 'AAPL', 'NVDA', 'MSFT', 'META', 'GOOGL', 'ASML', 'SAP', 'KO', 'AIR', 'CVX', 'PEP', 'PSNY', 'AMD', 'PLTR', 'AVGO', 'DE', 'NTR', 'ADM', 'LLY', 'MDT', 'ALV', 'XOM', 'NEE', 'ENPH'] as $symbol) {
         $response->assertSee($symbol);
     }
 
@@ -33,7 +33,19 @@ it('lists every stock on the stocks desk', function () {
         ->assertSee('Airbus SE')
         ->assertSee('Chevron Corp.')
         ->assertSee('PepsiCo, Inc.')
-        ->assertSee('Polestar Automotive');
+        ->assertSee('Polestar Automotive')
+        ->assertSee('Advanced Micro Devices')
+        ->assertSee('Palantir Technologies')
+        ->assertSee('Broadcom Inc.')
+        ->assertSee('Deere & Company')
+        ->assertSee('Nutrien Ltd.')
+        ->assertSee('Archer-Daniels-Midland')
+        ->assertSee('Eli Lilly and Company')
+        ->assertSee('Medtronic plc')
+        ->assertSee('Allianz SE')
+        ->assertSee('Exxon Mobil Corp.')
+        ->assertSee('NextEra Energy')
+        ->assertSee('Enphase Energy');
 });
 
 it('shows the newly added stocks in the ticker tape', function () {
@@ -46,7 +58,19 @@ it('shows the newly added stocks in the ticker tape', function () {
         ->assertSee('EURONEXT:AIR', false)
         ->assertSee('NYSE:CVX', false)
         ->assertSee('NASDAQ:PEP', false)
-        ->assertSee('NASDAQ:PSNY', false);
+        ->assertSee('NASDAQ:PSNY', false)
+        ->assertSee('NASDAQ:AMD', false)
+        ->assertSee('NASDAQ:PLTR', false)
+        ->assertSee('NASDAQ:AVGO', false)
+        ->assertSee('NYSE:DE', false)
+        ->assertSee('NYSE:NTR', false)
+        ->assertSee('NYSE:ADM', false)
+        ->assertSee('NYSE:LLY', false)
+        ->assertSee('NYSE:MDT', false)
+        ->assertSee('XETR:ALV', false)
+        ->assertSee('NYSE:XOM', false)
+        ->assertSee('NYSE:NEE', false)
+        ->assertSee('NASDAQ:ENPH', false);
 });
 
 it('can buy each newly added stock', function (string $symbol, string $name) {
@@ -76,4 +100,16 @@ it('can buy each newly added stock', function (string $symbol, string $name) {
     ['PEP', 'PepsiCo, Inc.'],
     ['GOOGL', 'Alphabet (Google)'],
     ['PSNY', 'Polestar Automotive'],
+    ['AMD', 'Advanced Micro Devices'],
+    ['PLTR', 'Palantir Technologies'],
+    ['AVGO', 'Broadcom Inc.'],
+    ['DE', 'Deere & Company'],
+    ['NTR', 'Nutrien Ltd.'],
+    ['ADM', 'Archer-Daniels-Midland'],
+    ['LLY', 'Eli Lilly and Company'],
+    ['MDT', 'Medtronic plc'],
+    ['ALV', 'Allianz SE'],
+    ['XOM', 'Exxon Mobil Corp.'],
+    ['NEE', 'NextEra Energy'],
+    ['ENPH', 'Enphase Energy'],
 ]);
